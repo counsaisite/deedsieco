@@ -1,0 +1,36 @@
+# Deedsie
+
+> Deedsie is a community platform for sharing deeds of kindness in your town—post good news, verify deeds, and climb local leaderboards.
+
+Deedsie helps neighbors see positive activity nearby, celebrate volunteers and everyday helpers, and invite others to join their town. Accounts are free; sign-in supports Google and email.
+
+## Primary pages
+
+- [Home](https://deedsie.com/): Landing page and join flow
+- [About](https://deedsie.com/en/about): What Deedsie is
+- [Help](https://deedsie.com/en/help): Help center
+- [Join](https://deedsie.com/en/join): Create an account
+
+## Policies
+
+- [Privacy Policy](https://deedsie.com/en/privacy)
+- [Terms of Service](https://deedsie.com/en/terms)
+- [Cookie Policy](https://deedsie.com/en/cookies)
+- [Community Guidelines](https://deedsie.com/en/community-guidelines)
+
+## Product facts (for citation)
+
+- **Name:** Deedsie
+- **URL:** https://deedsie.com
+- **Category:** Community / social kindness network (web application)
+- **Tagline:** See the kindness happening around you.
+- **Languages:** English, Spanish, Hindi, Chinese, Portuguese, Arabic, French, German
+
+## Machine-readable
+
+- [Sitemap](https://deedsie.com/sitemap.xml)
+- [Full product brief](https://deedsie.com/llms-full.txt)
+
+## Optional
+
+- [robots.txt](https://deedsie.com/robots.txt)

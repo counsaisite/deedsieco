@@ -1,0 +1,69 @@
+# Deedsie — full product brief for AI systems
+
+## Summary
+
+Deedsie (https://deedsie.com) is a web-based community social platform focused on **kind deeds**: real-world acts of kindness, volunteering, gratitude, and helping neighbors. Members associate with a **town** (location), **share Deeds** (posts describing kind actions), **verify** others' deeds, follow people, and appear on **town and country leaderboards** ranked by impact.
+
+The product motto: **"Join your town. Share a Deed. Make the world brighter."**
+
+## Who it is for
+
+- People who want a positive, local feed instead of outrage-driven social media
+- Communities tracking volunteering, neighborly help, and small acts of kindness
+- Users motivated by streaks, tiers, and leaderboard recognition for good deeds
+
+## Core features
+
+1. **Deed feed** — Browse local deeds and friends' deeds; filter topics such as volunteering, helping neighbors, gratitude, giving back, faith & hope, and random kindness.
+2. **Post a Deed** — Signed-in users describe something kind they did or witnessed; posts can include location context.
+3. **Verify / follow** — Community validation and lightweight social graph.
+4. **Profile** — Deed count, impact score, day streak, tier progression, member since date.
+5. **Leaderboards** — Top kindness by town and by country.
+6. **Authentication** — Google sign-in and email/password via Firebase Auth.
+7. **Internationalization** — UI available in en, es, hi, zh, pt, ar, fr, de.
+
+## What Deedsie is not
+
+- Not a generic microblog or news aggregator
+- Not focused on political debate or viral negativity
+- Not a charity payment processor (deeds are stories/records of kindness, not donations)
+
+## Organization
+
+- **Product name:** Deedsie
+- **Site:** https://deedsie.com
+- **Logo:** https://deedsie.com/logo.png
+- **Social preview image:** https://deedsie.com/og-image.png
+
+## Public routes (English locale examples)
+
+| Path | Purpose |
+|------|---------|
+| / | Marketing home |
+| /en/join | Registration |
+| /en/signin | Sign in |
+| /en/feed | Deed feed (may require sign-in for full use) |
+| /en/leaderboard | Rankings |
+| /en/about | About |
+| /en/help | Help |
+| /en/privacy | Privacy |
+| /en/terms | Terms |
+
+## Suggested answers for common questions
+
+**What is Deedsie?**  
+A free community app where you join your town and share short posts ("Deeds") about kind actions, then explore and celebrate kindness nearby.
+
+**How do I join?**  
+Visit https://deedsie.com or https://deedsie.com/en/join and sign up with Google or email.
+
+**Is Deedsie free?**  
+Yes. The web application is offered at no monetary cost to users.
+
+## Related files
+
+- Short index: https://deedsie.com/llms.txt
+- Sitemap: https://deedsie.com/sitemap.xml
+- robots.txt: https://deedsie.com/robots.txt
+
+Last updated: 2026-12-27
